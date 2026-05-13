@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+archive/
+*.npy
+*.png
+# Metadata files
+*:Zone.Identifier
+.DS_Store
+thumbs.db
